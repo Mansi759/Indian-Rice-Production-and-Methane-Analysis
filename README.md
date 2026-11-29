@@ -32,14 +32,6 @@ The project integrates rice production data with historical methane emission dat
 
 **Geographic Level:** State and district.
 
-**Variables Used:**
-- State
-- District
-- Year
-- Area
-- Production
-- Yield
-
 ### Part B – Methane Emissions and Water-Regime Data
 
 **Research Source:** Global Biogeochemical Cycles (2024).
